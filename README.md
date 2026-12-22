@@ -1,2 +1,2 @@
-# Nexora-webinars
-Recordings and materials from Nexora's medical aspirant webinars
+replacing PASTE-LINK-HERE
+https://github.com/YOUR-NAME/nexora-webinars/releases/download/dec19-webinar/Nexora-Webinar-Dec19-v3.mp4
